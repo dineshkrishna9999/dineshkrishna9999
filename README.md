@@ -31,9 +31,10 @@ An AI agent puts together a briefing for your stack, including breaking changes 
 
 ## Android TV, in Telugu
 
-**“రెండోది పెట్టు”** means *“Play the second one.”* I built
-[Cheppandi](https://github.com/dineshkrishna9999/cheppandi) so a parent can press one button,
-hear the movie choices in Telugu and pick one by voice.
+**“OG మూవీ పెట్టు”** (*“Play the movie OG.”*)
+
+I built [Cheppandi](https://github.com/dineshkrishna9999/cheppandi) so parents can press one
+button on the remote and ask for a movie in Telugu.
 I also built [OG TV Launcher](https://github.com/dineshkrishna9999/og-tv-launcher),
 an ad-free Android TV home screen that needs no internet permission.
 
