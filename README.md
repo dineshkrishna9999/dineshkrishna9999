@@ -39,7 +39,7 @@ Pick your stack to see its releases and security alerts. No account and no AI ra
 <a href="https://github.com/dineshkrishna9999/cheppandi#screenshots"><img align="right" width="42%" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/cheppandi/HEAD/docs/speaking.jpg" alt="Cheppandi asks in Telugu if it should play a movie"></a>
 
 **A TV you can talk to in Telugu.** I made it for parents who find a smart TV difficult.
-They press one button, the TV speaks first, and they say *"రెండోది పెట్టు"* ("play the second one").
+They press one button, the TV speaks first, and they say *"OG మూవీ పెట్టు"* ("play the OG movie").
 Built with the Gemini Live API.
 
 [Screenshots](https://github.com/dineshkrishna9999/cheppandi#screenshots) ·
