@@ -1,0 +1,61 @@
+name: Sky
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    # The paper is published after 00:30 UTC. GitHub delays jobs most at the start of an hour.
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# GitHub keeps only one waiting run. That is safe here, because each run handles every open cloud issue.
+concurrency:
+  group: sky
+
+jobs:
+  draw:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'cloud:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The default is the commit that triggered the run. It can be older than the last sky.
+          ref: main
+
+      - name: Collect the waiting clouds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue list --state open --limit 500 --json number,title,author > "$RUNNER_TEMP/issues.json"
+
+      - name: Draw the sky
+        env:
+          ISSUES_FILE: ${{ runner.temp }}/issues.json
+          REPLIES_FILE: ${{ runner.temp }}/replies.tsv
+        run: python3 sky/update.py
+
+      - name: Save the sky
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md sky
+          if ! git diff --cached --quiet; then
+            git commit -m "chore - update the sky"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      # Issues close only after the sky is saved. If a step fails, the next run tries them again.
+      - name: Reply to the visitors
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          failed=0
+          while IFS=$'\t' read -r number reply; do
+            gh issue close "$number" --comment "$reply" < /dev/null || failed=1
+          done < "$RUNNER_TEMP/replies.tsv"
+          exit "$failed"

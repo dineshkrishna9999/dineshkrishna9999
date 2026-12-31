@@ -1,49 +1,97 @@
-<img src="header.svg" width="100%" alt="Dinesh Karakambaka · AI agents and developer tools">
+<!-- The phone rule has no space in "scheme:dark" on purpose. With a space, GitHub's theme script drops the width rule and shows the phone picture on desktop. Phones follow the system theme. -->
+<a href="https://dineshkrishna9999.github.io/meghasandesam/">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=eba3aabf37">
+    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=eba3aabf37">
+    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=eba3aabf37">
+    <img src="sky/desktop-day.svg?v=eba3aabf37" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
+  </picture>
+</a>
 
-I started with embedded systems and Raspberry Pi projects. These days I build AI agents in Python
-and test how they choose tools and find evidence for their answers.
+In Kalidasa's poem *Meghaduta*, a cloud carries a message across India.
+Mine carries today's developer news, and messages from developers like you.
 
 **[Read today's paper](https://dineshkrishna9999.github.io/meghasandesam/)** ·
-[Projects](https://github.com/dineshkrishna9999?tab=repositories) ·
-[LinkedIn](https://www.linkedin.com/in/dinesh-krishna-ab62a6190)
+**[See the Telugu TV](https://github.com/dineshkrishna9999/cheppandi#screenshots)** ·
+**[Try the PDF agent](https://github.com/dineshkrishna9999/pageIndex-lab#try)** ·
+**[Send a cloud](#send-a-cloud)**
 
-## Developer news, two ways
+**In the big cloud:** <!-- headline starts -->[Critical ByteDance AI Agent Vulnerability Exploited in Attacks](https://dineshkrishna9999.github.io/meghasandesam/2026-12-31/)<!-- headline ends -->
 
-**[Meghasandesam](https://github.com/dineshkrishna9999/meghasandesam)** is my open-source newspaper
-for developers and IT teams. When four newsrooms cover one event, you get one headline and the
-sources behind it. Pick your stack to find relevant releases, package alerts and engineering stories.
-No account or AI ranking.
+## Things you can try
 
-[Compare reports](https://dineshkrishna9999.github.io/meghasandesam/2026-12-30/google-confirms-hackers-stole-gemini-4-ai-model-61e898a4bad8/) ·
+<a href="https://dineshkrishna9999.github.io/meghasandesam/"><img align="right" width="330" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/meghasandesam/HEAD/docs/briefing.png" alt="Meghasandesam front page with a personal stack and alerts"></a>
+
+### Meghasandesam
+
+**A daily newspaper for developers.** When four newsrooms cover one event, you get one headline and every source.
+Pick your stack to see its releases and security alerts. No account and no AI ranking.
+
+[Read it now](https://dineshkrishna9999.github.io/meghasandesam/) ·
 [Live updates](https://dineshkrishna9999.github.io/meghasandesam/live/) ·
-[RSS](https://dineshkrishna9999.github.io/meghasandesam/rss.xml)
+[Code](https://github.com/dineshkrishna9999/meghasandesam)
 
-**[FirstToKnow](https://github.com/dineshkrishna9999/firsttoknow)** is the terminal alternative.
-An AI agent puts together a briefing for your stack, including breaking changes and new projects.
+<br clear="both">
 
-## AI agents and Python
+<a href="https://github.com/dineshkrishna9999/cheppandi#screenshots"><img align="right" width="330" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/cheppandi/HEAD/docs/speaking.jpg" alt="Cheppandi asks in Telugu if it should play a movie"></a>
 
-| Project | What you can try |
-| --- | --- |
-| [PageIndex Lab](https://github.com/dineshkrishna9999/pageIndex-lab) | Watch a Google ADK agent navigate a PDF by section instead of searching a vector database. |
-| [ADK Agent Evaluation](https://github.com/dineshkrishna9999/adk-agent-evaluation) | Inspect the tools an agent called, not just its final answer. |
-| [Python Template](https://github.com/dineshkrishna9999/python-template) | Start a project with uv, Ruff, mypy, pytest, a dev container and CI already set up. |
+### Cheppandi
 
-## Android TV, in Telugu
+**A TV you can talk to in Telugu.** I made it for parents who find a smart TV difficult.
+They press one button, the TV speaks first, and they say *"రెండోది పెట్టు"* ("play the second one").
+Built with the Gemini Live API.
 
-**“OG మూవీ పెట్టు”** (*“Play the movie OG.”*)
+[Screenshots](https://github.com/dineshkrishna9999/cheppandi#screenshots) ·
+[Set it up](https://github.com/dineshkrishna9999/cheppandi#set-it-up) ·
+[Code](https://github.com/dineshkrishna9999/cheppandi)
 
-I built [Cheppandi](https://github.com/dineshkrishna9999/cheppandi) so parents can press one
-button on the remote and ask for a movie in Telugu.
-I also built [OG TV Launcher](https://github.com/dineshkrishna9999/og-tv-launcher),
-an ad-free Android TV home screen that needs no internet permission.
+<br clear="both">
 
-## Open source
+<a href="https://github.com/dineshkrishna9999/pageIndex-lab"><img align="right" width="330" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/pageIndex-lab/HEAD/assets/pageindex-lab.jpg" alt="PageIndex Lab turns a PDF into a section tree that an agent reads"></a>
 
-In [LangChain GraphRAG](https://github.com/ksachdeva/langchain-graphrag), I helped
-[move the project to uv](https://github.com/ksachdeva/langchain-graphrag/pull/6),
-[update the dev container for Debian Trixie](https://github.com/ksachdeva/langchain-graphrag/pull/10)
-and [fix a crash when running without Ollama](https://github.com/ksachdeva/langchain-graphrag/pull/11).
+### PageIndex Lab
+
+**PDF answers without a vector database.** The PDF becomes a tree of sections, and a Google ADK agent
+picks the pages to read. Run `uv sync`, add your model key to `.env`, and start `uv run poe agent`.
+Then ask it to summarize the included `sample_pdfs/pageindex_demo.pdf`.
+
+[Set it up](https://github.com/dineshkrishna9999/pageIndex-lab#setup) ·
+[Code](https://github.com/dineshkrishna9999/pageIndex-lab)
+
+<br clear="both">
+
+**Also in the village**
+
+- [FirstToKnow](https://github.com/dineshkrishna9999/firsttoknow): an agent briefs you on your stack in the terminal, breaking changes included.
+- [ADK Agent Evaluation](https://github.com/dineshkrishna9999/adk-agent-evaluation): test which tools an agent called, not only its final answer.
+- [OG TV Launcher](https://github.com/dineshkrishna9999/og-tv-launcher): an ad-free Android TV home screen that needs no internet permission.
+- [Python Template](https://github.com/dineshkrishna9999/python-template): uv, Ruff, mypy, pytest, a dev container and CI, already set up.
+
+I also contribute to [LangChain GraphRAG](https://github.com/ksachdeva/langchain-graphrag):
+[a move to uv](https://github.com/ksachdeva/langchain-graphrag/pull/6),
+[a dev container update](https://github.com/ksachdeva/langchain-graphrag/pull/10) and
+[a crash fix](https://github.com/ksachdeva/langchain-graphrag/pull/11).
+
+## Send a cloud
+
+Pick a message, then submit the issue that opens. The newest clouds cross the sky with their senders' GitHub names.
+Every sender also adds a light to the village: a lamp at night, and a marigold by day.
+
+**[I shipped something](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=cloud:shipped&body=Submit+this+issue+to+send+your+cloud.)** ·
+**[I fixed a bug](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=cloud:fixed&body=Submit+this+issue+to+send+your+cloud.)** ·
+**[I am learning](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=cloud:learning&body=Submit+this+issue+to+send+your+cloud.)** ·
+**[Chai break](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=cloud:chai&body=Submit+this+issue+to+send+your+cloud.)** ·
+**[Hello from afar](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=cloud:hello&body=Submit+this+issue+to+send+your+cloud.)**
+
+<!-- visitors starts -->
+
+**8 lamps are lit:** one for each of my 7 projects, and one for each sender (1 person so far). Latest clouds: [@dineshkrishna9999](https://github.com/dineshkrishna9999) (Hello from afar).
+
+<!-- visitors ends -->
+
+<sub>The moon shows its real phase, and rain falls in the monsoon months. [A little Python](sky/art.py) and GitHub Actions draw it all, with no outside widgets. Requests are public issues.</sub>
 
 > I've been blessed with the best mentors at every stage of my life. Whatever I build, however far
 > I go, it started because someone believed in me before I believed in myself.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/dinesh-krishna-ab62a6190)
