@@ -94,4 +94,4 @@ Every sender also adds a light to the village: a lamp at night, and a marigold b
 > I've been blessed with the best mentors at every stage of my life. Whatever I build, however far
 > I go, it started because someone believed in me before I believed in myself.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/dinesh-krishna-ab62a6190)
+[Connect on LinkedIn](https://www.linkedin.com/in/dinesh-karakambaka-ab62a6190/)
