@@ -13,7 +13,7 @@ Mine carries today's developer news, and messages from developers like you.
 
 **[Explore the village](https://dineshkrishna9999.github.io/)** ·
 **[Read today's paper](https://dineshkrishna9999.github.io/meghasandesam/)** ·
-**[See the Telugu TV](https://github.com/dineshkrishna9999/cheppandi#screenshots)** ·
+**[Talk to the Telugu TV](https://dineshkrishna9999.github.io/#tv)** ·
 **[Try the PDF agent](https://github.com/dineshkrishna9999/pageIndex-lab#try)** ·
 **[Send a cloud](#send-a-cloud)**
 
