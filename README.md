@@ -1,10 +1,10 @@
 <!-- The phone rule has no space in "scheme:dark" on purpose. With a space, GitHub's theme script drops the width rule and shows the phone picture on desktop. Phones follow the system theme. -->
 <a href="https://dineshkrishna9999.github.io/meghasandesam/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=eba3aabf37">
-    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=eba3aabf37">
-    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=eba3aabf37">
-    <img src="sky/desktop-day.svg?v=eba3aabf37" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
+    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=a8d2b820f2">
+    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=a8d2b820f2">
+    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=a8d2b820f2">
+    <img src="sky/desktop-day.svg?v=a8d2b820f2" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
   </picture>
 </a>
 
@@ -85,7 +85,7 @@ Every sender also adds a light to the village: a lamp at night, and a marigold b
 
 <!-- visitors starts -->
 
-**8 lamps are lit:** one for each of my 7 projects, and one for each sender (1 person so far). Latest clouds: [@dineshkrishna9999](https://github.com/dineshkrishna9999) (Hello from afar).
+**8 lamps are lit:** one for each of my 7 projects, and one for each sender (1 person so far). Latest clouds: [@dineshkrishna9999](https://github.com/dineshkrishna9999) (I shipped something).
 
 <!-- visitors ends -->
 
