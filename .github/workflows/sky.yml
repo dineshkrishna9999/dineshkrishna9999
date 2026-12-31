@@ -12,13 +12,13 @@ permissions:
   contents: write
   issues: write
 
-# GitHub keeps only one waiting run. That is safe here, because each run handles every open cloud issue.
+# GitHub keeps only one waiting run. That is safe here, because each run handles every open cloud and scene issue.
 concurrency:
   group: sky
 
 jobs:
   draw:
-    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'cloud:')
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'cloud:') || startsWith(github.event.issue.title, 'scene:')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -27,12 +27,12 @@ jobs:
           # The default is the commit that triggered the run. It can be older than the last sky.
           ref: main
 
-      - name: Collect the waiting clouds
+      - name: Collect the waiting clouds and scenes
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue list --state open --limit 500 --json number,title,author > "$RUNNER_TEMP/issues.json"
 
-      - name: Draw the sky
+      - name: Draw the sky and the film
         env:
           ISSUES_FILE: ${{ runner.temp }}/issues.json
           REPLIES_FILE: ${{ runner.temp }}/replies.tsv

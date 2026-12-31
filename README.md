@@ -15,9 +15,28 @@ Mine carries today's developer news, and messages from developers like you.
 **[Read today's paper](https://dineshkrishna9999.github.io/meghasandesam/)** ·
 **[Talk to the Telugu TV](https://dineshkrishna9999.github.io/#tv)** ·
 **[Try the PDF agent](https://github.com/dineshkrishna9999/pageIndex-lab#try)** ·
+**[Direct a movie scene](#the-movie-that-never-ends)** ·
 **[Send a cloud](#send-a-cloud)**
 
 **In the big cloud:** <!-- headline starts -->[Critical ByteDance AI Agent Vulnerability Exploited in Attacks](https://dineshkrishna9999.github.io/meghasandesam/2026-12-31/)<!-- headline ends -->
+
+## The movie that never ends
+
+<a href="#direct"><img src="sky/film.svg?v=f3c325a3f1" width="100%" alt="An open-air village cinema at night. The film on the screen is directed by visitors, and each scene shows its director's GitHub name."></a>
+
+**Strangers on GitHub direct this film.** You choose what happens next.
+Pick a scene and submit the issue that opens. In about a minute your scene is on the screen with your name, and you have a seat in the front row.
+
+<a name="direct"></a>**[Hero entry](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:hero&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[Song in the fields](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:song&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[Buffalo on the road](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:buffalo&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[Power cut](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:powercut&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[Fight in the rain](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:rainfight&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[The train arrives](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:train&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[Wedding drums](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:wedding&body=Submit+this+issue+to+direct+your+scene.)** ·
+**[Interval](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:interval&body=Submit+this+issue+to+direct+your+scene.)**
+
+<!-- directors starts --><!-- directors ends -->
 
 ## Things you can try
 
