@@ -22,7 +22,7 @@ Mine carries today's developer news, and messages from developers like you.
 
 ## The movie that never ends
 
-<a href="#direct"><img src="sky/film.svg?v=f3c325a3f1" width="100%" alt="An open-air village cinema at night. The film on the screen is directed by visitors, and each scene shows its director's GitHub name."></a>
+<a href="#direct"><img src="sky/film.svg?v=00bfd650ed" width="100%" alt="An open-air village cinema at night. The film on the screen is directed by visitors, and each scene shows its director's GitHub name."></a>
 
 **Strangers on GitHub direct this film.** You choose what happens next.
 Pick a scene and submit the issue that opens. In about a minute your scene is on the screen with your name, and you have a seat in the front row.
@@ -36,7 +36,11 @@ Pick a scene and submit the issue that opens. In about a minute your scene is on
 **[Wedding drums](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:wedding&body=Submit+this+issue+to+direct+your+scene.)** ·
 **[Interval](https://github.com/dineshkrishna9999/dineshkrishna9999/issues/new?title=scene:interval&body=Submit+this+issue+to+direct+your+scene.)**
 
-<!-- directors starts --><!-- directors ends -->
+<!-- directors starts -->
+
+**Newest directors:** [@dineshkrishna9999](https://github.com/dineshkrishna9999) (Wedding drums).
+
+<!-- directors ends -->
 
 ## Things you can try
 
