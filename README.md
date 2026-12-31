@@ -20,9 +20,9 @@ Mine carries today's developer news, and messages from developers like you.
 
 ## Things you can try
 
-<a href="https://dineshkrishna9999.github.io/meghasandesam/"><img align="right" width="330" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/meghasandesam/HEAD/docs/briefing.png" alt="Meghasandesam front page with a personal stack and alerts"></a>
-
 ### Meghasandesam
+
+<a href="https://dineshkrishna9999.github.io/meghasandesam/"><img align="right" width="42%" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/meghasandesam/HEAD/docs/briefing.png" alt="Meghasandesam front page with a personal stack and alerts"></a>
 
 **A daily newspaper for developers.** When four newsrooms cover one event, you get one headline and every source.
 Pick your stack to see its releases and security alerts. No account and no AI ranking.
@@ -33,9 +33,9 @@ Pick your stack to see its releases and security alerts. No account and no AI ra
 
 <br clear="both">
 
-<a href="https://github.com/dineshkrishna9999/cheppandi#screenshots"><img align="right" width="330" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/cheppandi/HEAD/docs/speaking.jpg" alt="Cheppandi asks in Telugu if it should play a movie"></a>
-
 ### Cheppandi
+
+<a href="https://github.com/dineshkrishna9999/cheppandi#screenshots"><img align="right" width="42%" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/cheppandi/HEAD/docs/speaking.jpg" alt="Cheppandi asks in Telugu if it should play a movie"></a>
 
 **A TV you can talk to in Telugu.** I made it for parents who find a smart TV difficult.
 They press one button, the TV speaks first, and they say *"రెండోది పెట్టు"* ("play the second one").
@@ -48,9 +48,9 @@ Built with the Gemini Live API.
 
 <br clear="both">
 
-<a href="https://github.com/dineshkrishna9999/pageIndex-lab"><img align="right" width="330" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/pageIndex-lab/HEAD/assets/pageindex-lab.jpg" alt="PageIndex Lab turns a PDF into a section tree that an agent reads"></a>
-
 ### PageIndex Lab
+
+<a href="https://github.com/dineshkrishna9999/pageIndex-lab"><img align="right" width="42%" hspace="12" src="https://raw.githubusercontent.com/dineshkrishna9999/pageIndex-lab/HEAD/assets/pageindex-lab.jpg" alt="PageIndex Lab turns a PDF into a section tree that an agent reads"></a>
 
 **PDF answers without a vector database.** The PDF becomes a tree of sections, and a Google ADK agent
 picks the pages to read. Run `uv sync`, add your model key to `.env`, and start `uv run poe agent`.
