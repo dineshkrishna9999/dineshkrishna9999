@@ -1,10 +1,10 @@
 <!-- The phone rule has no space in "scheme:dark" on purpose. With a space, GitHub's theme script drops the width rule and shows the phone picture on desktop. Phones follow the system theme. -->
 <a href="https://dineshkrishna9999.github.io/meghasandesam/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=a8d2b820f2">
-    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=a8d2b820f2">
-    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=a8d2b820f2">
-    <img src="sky/desktop-day.svg?v=a8d2b820f2" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
+    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=f1bf6511a0">
+    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=f1bf6511a0">
+    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=f1bf6511a0">
+    <img src="sky/desktop-day.svg?v=f1bf6511a0" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
   </picture>
 </a>
 
@@ -42,6 +42,7 @@ They press one button, the TV speaks first, and they say *"రెండోది
 Built with the Gemini Live API.
 
 [Screenshots](https://github.com/dineshkrishna9999/cheppandi#screenshots) ·
+[Get the APK](https://github.com/dineshkrishna9999/cheppandi/releases/latest) ·
 [Set it up](https://github.com/dineshkrishna9999/cheppandi#set-it-up) ·
 [Code](https://github.com/dineshkrishna9999/cheppandi)
 
@@ -62,9 +63,10 @@ Then ask it to summarize the included `sample_pdfs/pageindex_demo.pdf`.
 
 **Also in the village**
 
+- [Gurthu](https://github.com/dineshkrishna9999/gurthu): a memory agent for a family. It keeps both sides of a disagreement and hides private facts in code. [Watch the demo](https://github.com/dineshkrishna9999/gurthu/blob/main/demo/gurthu-demo.mp4).
 - [FirstToKnow](https://github.com/dineshkrishna9999/firsttoknow): an agent briefs you on your stack in the terminal, breaking changes included.
-- [ADK Agent Evaluation](https://github.com/dineshkrishna9999/adk-agent-evaluation): test which tools an agent called, not only its final answer.
-- [OG TV Launcher](https://github.com/dineshkrishna9999/og-tv-launcher): an ad-free Android TV home screen that needs no internet permission.
+- [ADK Agent Evaluation](https://github.com/dineshkrishna9999/adk-agent-evaluation): turn a list of questions into a pass or fail test, and see when an agent gets worse.
+- [OG TV Launcher](https://github.com/dineshkrishna9999/og-tv-launcher): an ad-free Android TV home screen that needs no internet permission. [Get the APK](https://github.com/dineshkrishna9999/og-tv-launcher/releases/latest).
 - [Python Template](https://github.com/dineshkrishna9999/python-template): uv, Ruff, mypy, pytest, a dev container and CI, already set up.
 
 I also contribute to [LangChain GraphRAG](https://github.com/ksachdeva/langchain-graphrag):
@@ -85,7 +87,7 @@ Every sender also adds a light to the village: a lamp at night, and a marigold b
 
 <!-- visitors starts -->
 
-**8 lamps are lit:** one for each of my 7 projects, and one for each sender (1 person so far). Latest clouds: [@dineshkrishna9999](https://github.com/dineshkrishna9999) (I shipped something).
+**9 lamps are lit:** one for each of my 8 projects, and one for each sender (1 person so far). Latest clouds: [@dineshkrishna9999](https://github.com/dineshkrishna9999) (I shipped something).
 
 <!-- visitors ends -->
 

@@ -31,8 +31,9 @@ INVITATION = CloudFace("Your cloud here", "send one below", dashed=True)
 PROJECT_FACES = [
     CloudFace("A TV in Telugu", "Cheppandi"),
     CloudFace("PDFs, no vectors", "PageIndex Lab"),
+    CloudFace("Family AI memory", "Gurthu"),
     CloudFace("Your stack, briefed", "FirstToKnow"),
-    CloudFace("Test the tool calls", "ADK Agent Evaluation"),
+    CloudFace("Catch a worse agent", "ADK Agent Evaluation"),
     CloudFace("A TV with no ads", "OG TV Launcher"),
     CloudFace("Start Python faster", "Python Template"),
 ]
