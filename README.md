@@ -1,10 +1,10 @@
 <!-- The phone rule has no space in "scheme:dark" on purpose. With a space, GitHub's theme script drops the width rule and shows the phone picture on desktop. Phones follow the system theme. -->
 <a href="https://dineshkrishna9999.github.io/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=b7204c1e97">
-    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=b7204c1e97">
-    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=b7204c1e97">
-    <img src="sky/desktop-day.svg?v=b7204c1e97" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
+    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="sky/phone-night.svg?v=96a62fefd8">
+    <source media="(max-width: 600px)" srcset="sky/phone-day.svg?v=96a62fefd8">
+    <source media="(prefers-color-scheme: dark)" srcset="sky/desktop-night.svg?v=96a62fefd8">
+    <img src="sky/desktop-day.svg?v=96a62fefd8" width="100%" alt="Dinesh Karakambaka builds AI agents, a developer newspaper and a TV that understands Telugu. In the picture, clouds carry a news headline and messages from visitors over a Telugu village. A developer sits on a hill with a laptop, and a family asks the TV to play a movie.">
   </picture>
 </a>
 
@@ -18,7 +18,7 @@ Mine carries today's developer news, and messages from developers like you.
 **[Direct a movie scene](#the-movie-that-never-ends)** ·
 **[Send a cloud](#send-a-cloud)**
 
-**In the big cloud:** <!-- headline starts -->[Anthropic confirms failed cyberattacks amid Google AI breach](https://dineshkrishna9999.github.io/meghasandesam/2027-01-01/)<!-- headline ends -->
+**In the big cloud:** <!-- headline starts -->[Meet Blood, an agent-first programming language coders actually enjoy](https://dineshkrishna9999.github.io/meghasandesam/2027-01-02/)<!-- headline ends -->
 
 ## The movie that never ends
 
